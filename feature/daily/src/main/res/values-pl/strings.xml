@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="daily_missing">Tej lokalizacji nie ma już na liście.</string>
+    <string name="daily_high">Maksimum %1$s</string>
+    <string name="daily_low">Minimum %1$s</string>
+</resources>

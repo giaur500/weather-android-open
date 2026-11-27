@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Lista lokalizacji -->
+    <string name="locations_title">Pogoda</string>
+    <string name="locations_settings">Ustawienia</string>
+    <string name="locations_current">Aktualna lokalizacja</string>
+    <string name="locations_saved">Zapisane lokalizacje</string>
+    <string name="locations_saved_empty">Dodaj miejscowość przyciskiem szukania.</string>
+    <string name="locations_search">Szukaj miejscowości</string>
+    <string name="locations_high_low">Maksimum %1$s, minimum %2$s</string>
+    <string name="locations_locating">Ustalam lokalizację…</string>
+    <string name="locations_permission_text">Zobacz pogodę tam, gdzie jesteś.</string>
+    <string name="locations_permission_action">Włącz lokalizację</string>
+    <string name="locations_approximate_text">Pozycja przybliżona — prognoza może dotyczyć punktu oddalonego o ok. 2 km.</string>
+    <string name="locations_approximate_action">Użyj dokładnej</string>
+    <string name="locations_unavailable_text">Nie udało się ustalić lokalizacji. Sprawdź, czy jest włączona w urządzeniu.</string>
+    <string name="locations_permission_denied">Bez dostępu do lokalizacji nie da się pokazać pogody dla miejsca, w którym jesteś.</string>
+    <string name="locations_remove">Usuń</string>
+    <string name="locations_move_up">Przenieś wyżej</string>
+    <string name="locations_move_down">Przenieś niżej</string>
+    <string name="locations_removed">Usunięto: %1$s</string>
+    <string name="locations_undo">Cofnij</string>
+    <string name="locations_no_data">Brak danych</string>
+
+    <!-- Wyszukiwarka -->
+    <string name="search_placeholder">Szukaj miejscowości</string>
+    <string name="search_clear">Wyczyść</string>
+    <string name="search_add">Dodaj do zapisanych: %1$s</string>
+    <string name="search_added">%1$s jest na liście zapisanych</string>
+    <string name="search_hint">Wpisz nazwę miejscowości, żeby dodać ją do listy.</string>
+    <string name="search_empty">Nie znaleziono miejscowości „%1$s”.</string>
+    <string name="search_unsupported">Wybrane źródło danych nie obsługuje wyszukiwania miejscowości.</string>
+    <string name="locations_alert_more">+%1$d</string>
+    <string name="locations_alert_more_description">i jeszcze %1$d</string>
+</resources>

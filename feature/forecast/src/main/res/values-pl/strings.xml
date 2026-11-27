@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="forecast_feels_like">Odczuwalna %1$s</string>
+    <string name="forecast_high_low">Maks. %1$s · Min. %2$s</string>
+    <string name="forecast_missing">Tej lokalizacji nie ma już na liście.</string>
+    <string name="forecast_save">Zapisz</string>
+    <string name="forecast_save_description">Zapisz %1$s na liście</string>
+    <string name="forecast_saved">Zapisano</string>
+    <string name="forecast_saved_description">%1$s jest na liście zapisanych</string>
+    <string name="forecast_map_title">Mapa pogody</string>
+    <string name="forecast_trends_title">Nadchodzące zmiany</string>
+</resources>

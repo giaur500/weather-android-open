@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez tools/graphics/gen_graphics.py — nie edytować ręcznie. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M13.85,27.6C9.97,27.6 6.76,24.59 6.52,20.72C6.27,16.85 9.07,13.45 12.91,12.96C13.6,8.49 17.21,5.04 21.7,4.56C26.2,4.07 30.45,6.67 32.08,10.89C34.39,10.55 36.73,11.2 38.55,12.66C40.36,14.12 41.49,16.28 41.65,18.6C41.82,20.93 41.01,23.22 39.42,24.93C37.83,26.63 35.61,27.6 33.27,27.6ZM13.85,27.6"
+        android:strokeColor="#1C1E44"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18,34.25C18.77,36.12 21.06,36.78 21.06,39.69C21.06,43.77 14.94,43.77 14.94,39.69C14.94,36.78 17.23,36.12 18,34.25ZM18,34.25"
+        android:fillColor="#0958C8" />
+    <path
+        android:pathData="M31,36.1L31,42.9M33.95,37.8L28.05,41.2M33.95,41.2L28.05,37.8"
+        android:strokeColor="#2457C5"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

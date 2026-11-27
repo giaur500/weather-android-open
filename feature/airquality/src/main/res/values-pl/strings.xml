@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="air_quality_missing">Tej lokalizacji nie ma już na liście.</string>
+    <string name="air_quality_no_data">Serwis nie podaje jakości powietrza dla tego miejsca.</string>
+    <string name="air_quality_now">Obecne warunki</string>
+    <string name="air_quality_primary_pollutant">Główne zanieczyszczenie: %1$s</string>
+    <string name="air_quality_general">Ogólna populacja:</string>
+    <string name="air_quality_sensitive">Populacja osób wrażliwych:</string>
+    <!-- Jednoliterowe słowa związane twardą spacją z następnym (nie zostają na końcu wiersza). -->
+    <string name="air_quality_about_index">Indeks jakości powietrza to skala, w której określany jest poziom zanieczyszczenia powietrza na danym obszarze.</string>
+    <string name="air_quality_about_health">Różne wartości indeksu jakości powietrza są powiązane z różnymi problemami zdrowotnymi. Ta skala informuje użytkowników o potencjalnym zagrożeniu dla ich zdrowia.</string>
+    <string name="air_quality_about_eaqi">Wartość EAQI jest określana na podstawie pomiarów 5 rodzajów zanieczyszczeń powietrza: pyłu zawieszonego (PM2,5 i PM10), ozonu (O3), dwutlenku siarki (SO2) i dwutlenku azotu (NO2) w okresie 1–24 godzin.</string>
+</resources>

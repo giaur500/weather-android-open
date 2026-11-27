@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metric_missing">This location is no longer on the list.</string>
+    <string name="metric_no_data">The hourly forecast does not reach this day or does not include this measure.</string>
+    <string name="metric_about_precipitation_1">Precipitation is water falling from clouds as liquid or solid: rain, drizzle, snow, sleet or hail.</string>
+    <string name="metric_about_precipitation_2">The chart shows the forecast amount of precipitation in the coming hours and the chance that it falls in each hour. The value at the top is the total for the whole day, and “Now” is the amount measured in the last hour.</string>
+    <string name="metric_about_wind_1">Wind speed is the average of the measurements taken during the hour. The direction the wind blows from is shown above each value, and the arrow at the strongest wind shows where it blows to.</string>
+    <string name="metric_about_wind_2">Gusts are brief bursts of wind, lasting a few seconds and clearly stronger than the average. The service reports them when they exceed about 26 km/h.</string>
+    <string name="metric_about_uv_1">The UV index describes the strength of the sun\'s ultraviolet radiation on a scale from 0 to 11 and above — the higher the value, the faster sunburn occurs.</string>
+    <string name="metric_about_uv_2">UV radiation can cause sunburn and eye damage and raises the risk of skin cancer. The higher the index, the greater the risk.</string>
+    <string name="metric_about_uv_low_title">0–2: low.</string>
+    <string name="metric_about_uv_low">Protection is usually not needed. If you stay outside for long, sunglasses and sunscreen on exposed skin are enough.</string>
+    <string name="metric_about_uv_mid_title">3–7: moderate to high.</string>
+    <string name="metric_about_uv_mid">Protection is needed. Seek shade from late morning to mid-afternoon; outside, wear a wide-brimmed hat, sunglasses and SPF 15+ sunscreen.</string>
+    <string name="metric_about_uv_high_title">8 and above: very high to extreme.</string>
+    <string name="metric_about_uv_high">Extra protection is needed. When your shadow is shorter than you are, the sun is at its strongest — stay in the shade, cover your skin with clothing and apply a thick layer of broad-spectrum SPF 15+ sunscreen.</string>
+    <string name="metric_about_humidity_1">Relative humidity is the amount of water vapour in the air compared with the most the air can hold at that temperature.</string>
+    <string name="metric_about_humidity_2">The dew point is the temperature to which the air would have to cool for humidity to reach 100% — then the vapour condenses into dew or fog. The higher the dew point, the muggier the air feels.</string>
+    <string name="metric_about_pressure_1">Atmospheric, or barometric, pressure is the force the air above exerts on the Earth\'s surface. The app shows pressure reduced to mean sea level (MSLP), so values from different places can be compared.</string>
+    <string name="metric_about_pressure_2">Falling pressure usually signals worsening weather, rising pressure an improvement. Rapid changes in pressure give some people headaches, joint pain and fatigue.</string>
+    <string name="metric_about_visibility_1">Visibility is the distance at which large objects can be seen against the sky or the horizon. Precipitation, fog, haze, dust and smoke reduce it.</string>
+</resources>

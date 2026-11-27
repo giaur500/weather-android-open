@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez tools/graphics/gen_graphics.py — nie edytować ręcznie. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group>
+        <clip-path android:pathData="M-8,-8L-8,56L56,56L56,-8ZM19.33,40.84C15.75,40.84 12.78,38.06 12.55,34.48C12.32,30.91 14.91,27.77 18.47,27.32C19.1,23.19 22.43,20 26.58,19.55C30.73,19.11 34.67,21.5 36.17,25.4C38.3,25.09 40.47,25.69 42.14,27.04C43.82,28.39 44.86,30.38 45.02,32.53C45.17,34.68 44.42,36.79 42.95,38.37C41.48,39.95 39.43,40.84 37.27,40.84ZM19.33,40.84" />
+        <path
+            android:pathData="M27.32,21.56C25.5,25.28 21.83,27.73 17.7,27.98C13.57,28.23 9.63,26.25 7.37,22.78C5.11,19.32 4.88,14.91 6.78,11.23C8.68,7.55 12.4,5.18 16.53,5.01C12.23,8.09 11.11,14.02 14.01,18.45C16.9,22.89 22.77,24.26 27.32,21.56ZM27.32,21.56"
+            android:fillColor="#3470E6" />
+    </group>
+    <path
+        android:pathData="M19.33,40.84C15.75,40.84 12.78,38.06 12.55,34.48C12.32,30.91 14.91,27.77 18.47,27.32C19.1,23.19 22.43,20 26.58,19.55C30.73,19.11 34.67,21.5 36.17,25.4C38.3,25.09 40.47,25.69 42.14,27.04C43.82,28.39 44.86,30.38 45.02,32.53C45.17,34.68 44.42,36.79 42.95,38.37C41.48,39.95 39.43,40.84 37.27,40.84ZM19.33,40.84"
+        android:strokeColor="#1C1E44"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

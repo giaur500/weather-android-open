@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="air_quality_missing">This location is no longer on the list.</string>
+    <string name="air_quality_no_data">The service gives no air quality for this place.</string>
+    <string name="air_quality_now">Current conditions</string>
+    <string name="air_quality_primary_pollutant">Main pollutant: %1$s</string>
+    <string name="air_quality_general">General population:</string>
+    <string name="air_quality_sensitive">Sensitive groups:</string>
+    <string name="air_quality_about_index">The air quality index is a scale that describes the level of air pollution in an area.</string>
+    <string name="air_quality_about_health">Different values of the air quality index are linked to different health concerns. The scale tells you about potential risks to your health.</string>
+    <string name="air_quality_about_eaqi">The EAQI value is based on measurements of 5 air pollutants: particulate matter (PM2.5 and PM10), ozone (O3), sulphur dioxide (SO2) and nitrogen dioxide (NO2) over 1–24 hours.</string>
+</resources>

@@ -1,0 +1,16 @@
+{
+  "allowUserEdit": true,
+  "values": {
+    "scenario_preset": "auto",
+    "alert_mode": "by_location",
+    "aqi_scale": "EAQI",
+    "include_synoptic_commentary": true,
+    "include_ground_temperature": true,
+    "include_surface_pressure": true,
+    "include_quarters": true,
+    "reject_outside_poland": false,
+    "commentary_tag": "",
+    "test_token": "",
+    "ttlSeconds": 600
+  }
+}

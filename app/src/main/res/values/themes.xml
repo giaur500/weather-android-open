@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Motyw okna przed startem Compose; właściwe kolory ustawia WeatherTheme. Tło okna jest
+         takie jak tło listy lokalizacji, żeby start aplikacji nie błyskał innym kolorem. -->
+    <style name="Theme.Weather" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background</item>
+    </style>
+</resources>

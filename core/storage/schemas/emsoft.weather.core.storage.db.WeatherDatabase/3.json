@@ -1,0 +1,95 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "ee7c4359f8ee54855c4d70cc0bd1dbd9",
+    "entities": [
+      {
+        "tableName": "endpoint_cache",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`geocode` TEXT NOT NULL, `language` TEXT NOT NULL, `units` TEXT NOT NULL, `endpoint` TEXT NOT NULL, `payload` TEXT, `expires_at` INTEGER NOT NULL, `valid_time_utc` INTEGER, `first_valid_time_utc` INTEGER, `observation_valid_time_utc` INTEGER, `fetched_at` INTEGER NOT NULL, PRIMARY KEY(`geocode`, `language`, `units`, `endpoint`))",
+        "fields": [
+          {
+            "fieldPath": "geocode",
+            "columnName": "geocode",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "language",
+            "columnName": "language",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "units",
+            "columnName": "units",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endpoint",
+            "columnName": "endpoint",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "payload",
+            "columnName": "payload",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "expiresAtEpochMilli",
+            "columnName": "expires_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "validTimeUtc",
+            "columnName": "valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "firstValidTimeUtc",
+            "columnName": "first_valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "observationValidTimeUtc",
+            "columnName": "observation_valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fetchedAtEpochMilli",
+            "columnName": "fetched_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "geocode",
+            "language",
+            "units",
+            "endpoint"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_endpoint_cache_fetched_at",
+            "unique": false,
+            "columnNames": [
+              "fetched_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_endpoint_cache_fetched_at` ON `${TABLE_NAME}` (`fetched_at`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'ee7c4359f8ee54855c4d70cc0bd1dbd9')"
+    ]
+  }
+}

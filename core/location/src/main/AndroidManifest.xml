@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+      Prosimy o obie: przy samej przybliżonej system przesuwa pozycję o do ok. 2 km, co wystarcza,
+      by prognoza dotyczyła innej komórki siatki niż miejsce użytkownika. Android 12+ pozwala
+      użytkownikowi wybrać, którą przyznaje.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+</manifest>

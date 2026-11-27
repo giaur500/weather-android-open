@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Lokalna konfiguracja i IDE
+local.properties
+.idea/
+*.iml
+.kotlin/
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Podpisywanie: klucze nigdy nie trafiają do repozytorium; wydania podpisane w Android Studio
+*.jks
+*.keystore
+/app/*/release/
+
+# System
+.DS_Store

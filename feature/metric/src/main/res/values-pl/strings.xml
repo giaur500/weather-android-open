@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metric_missing">Tej lokalizacji nie ma już na liście.</string>
+    <string name="metric_no_data">Prognoza godzinowa nie sięga tego dnia albo nie zawiera tej miary.</string>
+    <string name="metric_about_precipitation_1">Opady to woda, która spada z chmur w postaci ciekłej albo stałej: deszczu, mżawki, śniegu, deszczu ze śniegiem czy gradu.</string>
+    <string name="metric_about_precipitation_2">Wykres pokazuje prognozowaną ilość opadu w kolejnych godzinach i prawdopodobieństwo, że w danej godzinie wystąpi. Wartość na górze to suma na całą dobę, a „Teraz\" — opad zmierzony w ostatniej godzinie.</string>
+    <string name="metric_about_wind_1">Prędkość wiatru to średnia z pomiarów w danej godzinie. Nad wartością podany jest kierunek, z którego wieje wiatr, a strzałka przy najsilniejszym wietrze pokazuje, dokąd wieje.</string>
+    <string name="metric_about_wind_2">Porywy to krótkie, kilkusekundowe uderzenia wiatru, wyraźnie silniejsze od średniej. Serwis podaje je, gdy przekraczają ok. 26 km/godz.</string>
+    <string name="metric_about_uv_1">Indeks UV opisuje siłę promieniowania ultrafioletowego Słońca w skali od 0 do 11 i więcej — im wyższa wartość, tym szybciej dochodzi do oparzeń.</string>
+    <string name="metric_about_uv_2">Promieniowanie UV może powodować oparzenia słoneczne i uszkodzenia oczu oraz zwiększa ryzyko nowotworów skóry. Im wyższy indeks, tym większe ryzyko.</string>
+    <string name="metric_about_uv_low_title">0–2: niski.</string>
+    <string name="metric_about_uv_low">Ochrona zwykle nie jest potrzebna. Przy dłuższym przebywaniu na zewnątrz wystarczą okulary przeciwsłoneczne i krem z filtrem na odsłoniętą skórę.</string>
+    <string name="metric_about_uv_mid_title">3–7: umiarkowany do wysokiego.</string>
+    <string name="metric_about_uv_mid">Ochrona jest potrzebna. Od późnego poranka do popołudnia szukaj cienia; na zewnątrz noś nakrycie głowy z rondem, okulary przeciwsłoneczne i krem z filtrem SPF 15 lub wyższym.</string>
+    <string name="metric_about_uv_high_title">8 i więcej: bardzo wysoki do ekstremalnego.</string>
+    <string name="metric_about_uv_high">Potrzebna jest dodatkowa ochrona. Gdy Twój cień jest krótszy niż Twój wzrost, słońce działa najsilniej — przebywaj w cieniu, osłoń skórę ubraniem i nałóż grubą warstwę kremu o szerokim spektrum z filtrem SPF 15 lub wyższym.</string>
+    <string name="metric_about_humidity_1">Wilgotność względna to ilość pary wodnej w powietrzu w porównaniu z największą, jaką powietrze może pomieścić w danej temperaturze.</string>
+    <string name="metric_about_humidity_2">Punkt rosy to temperatura, do której powietrze musiałoby się ochłodzić, żeby wilgotność osiągnęła 100% — wtedy para skrapla się w rosę albo mgłę. Im wyższy punkt rosy, tym bardziej parne wydaje się powietrze.</string>
+    <string name="metric_about_pressure_1">Ciśnienie atmosferyczne, nazywane też barometrycznym, to nacisk, jaki wywiera na powierzchnię Ziemi powietrze nad nią. Aplikacja pokazuje ciśnienie sprowadzone do poziomu morza (MSLP), dzięki czemu wartości z różnych miejsc da się porównać.</string>
+    <string name="metric_about_pressure_2">Spadek ciśnienia zwykle zapowiada pogorszenie pogody, a wzrost — poprawę. Szybkie zmiany ciśnienia u części osób wywołują bóle głowy i stawów oraz zmęczenie.</string>
+    <string name="metric_about_visibility_1">Widoczność to odległość, z jakiej da się dostrzec duże obiekty na tle nieba lub horyzontu. Ograniczają ją opady, mgła, zamglenie, pył i dym.</string>
+</resources>

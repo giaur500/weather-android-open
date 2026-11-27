@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_units_auto">Automatic</string>
+    <string name="settings_units_auto_hint">According to the region set on this device</string>
+    <string name="settings_units_metric">Metric</string>
+    <string name="settings_units_metric_hint">°C, km/h, mm, hPa, km</string>
+    <string name="settings_units_imperial">Imperial</string>
+    <string name="settings_units_imperial_hint">°F, mph, in, inHg, mi</string>
+    <string name="settings_backend">Data source</string>
+    <string name="settings_backend_builtin">Built-in</string>
+    <string name="settings_backend_custom">Custom</string>
+    <string name="settings_backend_custom_empty">No custom sources added yet.</string>
+    <string name="settings_backend_add_from_file">Add source from file</string>
+    <string name="settings_backend_importing">Importing…</string>
+    <string name="settings_backend_version">v%1$s</string>
+    <string name="settings_backend_delete_cd">Delete source %1$s</string>
+    <string name="settings_backend_status_configured">Configured</string>
+    <string name="settings_backend_status_required_missing">Configuration required</string>
+    <string name="settings_backend_status_not_required">No configuration required</string>
+    <string name="settings_backend_configure">Configure</string>
+
+    <!-- Dialogs and messages for custom data sources -->
+    <string name="settings_backend_overwrite_title">Overwrite existing provider?</string>
+    <string name="settings_backend_overwrite_body">Provider “%1$s” version v%2$s is already installed. Overwriting will update the plugin package and keep your existing configuration.</string>
+    <string name="settings_backend_overwrite_confirm">Overwrite</string>
+    <string name="settings_backend_switch_title">Switch data source?</string>
+    <string name="settings_backend_switch_body_added">Added “%1$s” (v%2$s). Would you like to switch to it now?</string>
+    <string name="settings_backend_switch_body_updated">Updated “%1$s” (v%2$s) while keeping its configuration. Would you like to switch to it now?</string>
+    <string name="settings_backend_switch_confirm">Switch</string>
+    <string name="settings_backend_switch_later">Later</string>
+    <string name="settings_backend_delete_title">Delete data source?</string>
+    <string name="settings_backend_delete_body">“%1$s” (v%2$s), its saved configuration, and cached forecasts will be permanently deleted.</string>
+    <string name="settings_backend_delete_confirm">Delete</string>
+    <string name="settings_backend_cancel">Cancel</string>
+    <string name="settings_backend_cannot_delete_active">“%1$s” is currently in use. Switch to another data source before deleting it.</string>
+    <string name="settings_backend_removed">Deleted “%1$s” (v%2$s).</string>
+    <string name="settings_backend_updated_active">Updated “%1$s” (v%2$s). Saved configuration was kept.</string>
+    <string name="settings_backend_import_read_failed">Could not read the selected file.</string>
+    <string name="settings_backend_import_err_unsupported">Custom plugins are not enabled in this build.</string>
+    <string name="settings_backend_import_err_too_large">Plugin file is too large (maximum 2 MB).</string>
+    <string name="settings_backend_import_err_archive">The selected file is not a valid plugin archive (.wplug / .zip).</string>
+    <string name="settings_backend_import_err_missing_manifest">Plugin archive is missing manifest.json.</string>
+    <string name="settings_backend_import_err_invalid_manifest">Plugin manifest.json is invalid.</string>
+    <string name="settings_backend_import_err_api_version">This plugin requires an unsupported plugin API version.</string>
+    <string name="settings_backend_import_err_missing_script">Plugin archive is missing its entry script.</string>
+    <string name="settings_backend_import_err_script_load">Could not load the plugin script.</string>
+    <string name="settings_backend_import_err_storage">Could not save the plugin package to app storage.</string>
+
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_system_hint">Light or dark, as set on this device</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_light_hint">Weather details at night stay dark, like the sky</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_dark_hint">Weather details during the day too</string>
+    <string name="settings_scale">Interface scale</string>
+    <string name="settings_scale_hint">Makes the whole interface larger or smaller — like display size in Android settings. A larger scale fits less on the screen.</string>
+    <string name="settings_scale_value">%1$d%%</string>
+    <string name="settings_scale_reset" formatted="false">Reset to 100%</string>
+
+    <!-- Ekran konfiguracji dostawcy -->
+    <string name="backend_config_title">Provider configuration</string>
+    <string name="backend_config_not_found">This data source is not available.</string>
+    <string name="backend_config_save">Save</string>
+    <string name="backend_config_reset">Restore defaults</string>
+    <string name="backend_config_test">Test connection</string>
+    <string name="backend_config_testing">Testing…</string>
+    <string name="backend_config_test_ok">Connection succeeded.</string>
+    <string name="backend_config_show">Show</string>
+    <string name="backend_config_hide">Hide</string>
+    <string name="backend_config_open_link">Open</string>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sun_missing">This location is no longer on the list.</string>
+    <string name="sun_no_data">There is no sunrise and sunset data for this day.</string>
+    <string name="sun_about_dawn">the moment the sky starts to brighten before sunrise.</string>
+    <string name="sun_about_sunrise">the moment the sun appears above the horizon.</string>
+    <string name="sun_about_noon">the moment when the sun is highest in the sky — halfway between sunrise and sunset.</string>
+    <string name="sun_about_sunset">the moment the sun disappears below the horizon.</string>
+    <string name="sun_about_dusk">the moment the last daylight fades after sunset.</string>
+    <string name="sun_day_length">Day length</string>
+    <string name="sun_night_length">Night length</string>
+    <string name="sun_elevation_above">The sun is %1$s above the horizon</string>
+    <string name="sun_elevation_below">The sun is %1$s below the horizon</string>
+    <string name="sun_noon_elevation">Maximum elevation at solar noon: %1$s</string>
+</resources>

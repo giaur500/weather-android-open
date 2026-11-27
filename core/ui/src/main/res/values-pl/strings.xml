@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Etykiety formatowania -->
+    <string name="ui_now">Teraz</string>
+    <string name="ui_today">Dziś</string>
+    <string name="ui_unit_kmh">km/godz.</string>
+    <string name="ui_unit_mph">mph</string>
+    <string name="ui_unit_mm">mm</string>
+    <string name="ui_unit_cm">cm</string>
+    <string name="ui_unit_in">cal.</string>
+    <string name="ui_unit_hpa">hPa</string>
+    <string name="ui_unit_inhg">inHg</string>
+    <string name="ui_unit_km">km</string>
+    <string name="ui_unit_mi">mil</string>
+    <string-array name="ui_uv_levels">
+        <item>Niski</item>
+        <item>Średni</item>
+        <item>Wysoki</item>
+        <item>Bardzo wysoki</item>
+        <item>Ekstremalny</item>
+    </string-array>
+    <string-array name="ui_air_quality_categories">
+        <item>Dobra</item>
+        <item>Przeciętna</item>
+        <item>Umiarkowana</item>
+        <item>Zła</item>
+        <item>Bardzo zła</item>
+        <item>Skrajnie zła</item>
+    </string-array>
+    <string name="ui_air_quality_headline">%1$s jakość powietrza</string>
+
+    <!-- Nagłówki i karty -->
+    <string name="ui_back">Wstecz</string>
+    <string name="ui_as_of">Stan na: %1$s</string>
+    <string name="ui_hourly_forecast">Prognoza godzinowa</string>
+    <string name="ui_hourly_temp_air">Powietrze</string>
+    <string name="ui_hourly_temp_ground">Grunt</string>
+    <string name="ui_hourly_temp_ground_min">Grunt min</string>
+    <string name="ui_hourly_temp_ground_avg">Grunt śr.</string>
+    <string name="ui_hourly_temp_ground_max">Grunt max</string>
+    <string name="ui_daily_forecast">Prognoza %1$d-dniowa</string>
+    <string name="ui_daily_forecast_unknown">Prognoza dzienna</string>
+    <string name="ui_source_description">Źródło danych: %1$s</string>
+
+    <!-- Kafelki -->
+    <string name="ui_tile_precipitation">Opady</string>
+    <string name="ui_tile_precipitation_rain">Dzienna suma opadów deszczu</string>
+    <string name="ui_tile_precipitation_snow">Dzienna suma opadów śniegu</string>
+    <string name="ui_tile_wind">Wiatr</string>
+    <string name="ui_tile_wind_from">Skąd: %1$s</string>
+    <string name="ui_tile_sun">Wschód i zachód słońca</string>
+    <string name="ui_tile_sunrise">Wschód słońca</string>
+    <string name="ui_tile_sunset">Zachód słońca</string>
+    <string name="ui_sun_dawn">Świt</string>
+    <string name="ui_sun_noon">Południe</string>
+    <string name="ui_sun_dusk">Zmierzch</string>
+    <string name="ui_tile_uv">Indeks UV</string>
+    <string name="ui_tile_air_quality">Jakość powietrza</string>
+    <string name="ui_tile_visibility">Widoczność</string>
+    <string name="ui_tile_humidity">Wilgotność</string>
+    <string name="ui_tile_dew_point">Punkt rosy</string>
+    <string name="ui_tile_pressure">Ciśnienie</string>
+    <string name="ui_tile_pressure_surface">Grunt: %1$s</string>
+
+    <!-- Godzina po godzinie -->
+    <string name="ui_duration_hours_minutes">%1$d godz. %2$d min</string>
+    <string name="ui_duration_minutes">%1$d min</string>
+    <string name="ui_metric_today_total">Dzisiejsze opady</string>
+    <string name="ui_metric_day_total">Opady · %1$s</string>
+    <string name="ui_metric_today_highest">Dzisiejsza najwyższa wartość</string>
+    <string name="ui_metric_day_highest">Najwyższa wartość · %1$s</string>
+    <string name="ui_metric_today_average">Dzisiejsza średnia</string>
+    <string name="ui_metric_day_average">Średnia · %1$s</string>
+    <string name="ui_metric_day_lowest">Najniższa wartość · %1$s</string>
+    <string name="ui_metric_current">Obecne warunki</string>
+    <string name="ui_metric_gusts_up_to">Porywy do %1$s</string>
+    <string name="ui_metric_dew_point_now">Punkt rosy teraz: %1$s</string>
+    <string name="ui_metric_surface_pressure_now">Na poziomie gruntu: %1$s</string>
+    <string name="ui_metric_precip_last_24h">Ostatnie 24 godz.: %1$s</string>
+    <string name="ui_metric_gust_short">poryw %1$s</string>
+
+    <!-- Stany i błędy -->
+    <string name="ui_loading">Wczytywanie…</string>
+    <string name="ui_retry">Spróbuj ponownie</string>
+    <string name="ui_error_no_connection">Brak połączenia z siecią.</string>
+    <string name="ui_error_server">Serwis pogodowy odpowiedział błędem.</string>
+    <string name="ui_error_api_key">Serwis pogodowy odrzucił zapytanie.</string>
+    <string name="ui_error_configuration_required">Wybrane źródło danych wymaga konfiguracji w Ustawieniach.</string>
+    <string name="ui_error_location_not_supported">Wybrane źródło danych nie obsługuje tej lokalizacji.</string>
+    <string name="ui_error_malformed">Serwis pogodowy przysłał nieoczekiwaną odpowiedź.</string>
+    <string name="ui_error_unknown">Coś poszło nie tak.</string>
+    <string name="ui_error_showing_cached">%1$s Pokazuję wcześniej pobrane dane.</string>
+
+    <!-- Karta ostrzeżeń -->
+    <string name="ui_alert_from">Od</string>
+    <string name="ui_alert_to">Do</string>
+    <string name="ui_alert_until_cancelled">do odwołania</string>
+    <string name="ui_alert_instruction">Zalecenia</string>
+    <string name="ui_alert_more">Więcej</string>
+    <string name="ui_alert_less">Mniej</string>
+    <string name="ui_alert_issuer">Wystawca: %1$s</string>
+    <string name="ui_alert_counter">%1$d/%2$d</string>
+    <string name="ui_alert_counter_description">Ostrzeżenie %1$d z %2$d</string>
+    <string name="ui_alert_previous">Poprzednie ostrzeżenie</string>
+    <string name="ui_alert_next">Następne ostrzeżenie</string>
+
+    <!-- Komentarz synoptyka -->
+    <string name="ui_commentary_published">Opublikowano</string>
+    <string name="ui_commentary_author">Autor: %1$s</string>
+
+    <!-- Zdanie „Nadchodzące zmiany” -->
+    <string name="ui_trend_next_3_days">w kolejnych 3 dniach</string>
+    <string name="ui_trend_next_7_days">w kolejnych 7 dniach</string>
+    <string name="ui_trend_occur_temperature">nastąpi</string>
+    <string name="ui_trend_occur_singular">wystąpi</string>
+    <string name="ui_trend_occur_plural">wystąpią</string>
+    <string name="ui_trend_cooling">ochłodzenie</string>
+    <string name="ui_trend_warming">ocieplenie</string>
+    <string name="ui_trend_freezing_rain">marznący deszcz</string>
+    <string name="ui_trend_storm">burze</string>
+    <string name="ui_trend_rain">znaczne opady deszczu</string>
+    <string name="ui_trend_snow">znaczne opady śniegu</string>
+    <string name="ui_trend_fog">mgły</string>
+    <string name="ui_trend_wind">silny wiatr</string>
+    <string name="ui_trend_and">i</string>
+    <string name="ui_trend_and_also">oraz</string>
+    <string name="ui_trend_next_horizon">a</string>
+</resources>

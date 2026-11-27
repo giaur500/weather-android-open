@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="forecast_feels_like">Feels like %1$s</string>
+    <string name="forecast_high_low">High %1$s · Low %2$s</string>
+    <string name="forecast_missing">This location is no longer on the list.</string>
+    <string name="forecast_save">Save</string>
+    <string name="forecast_save_description">Save %1$s to the list</string>
+    <string name="forecast_saved">Saved</string>
+    <string name="forecast_saved_description">%1$s is on the saved list</string>
+    <string name="forecast_map_title">Weather map</string>
+    <string name="forecast_trends_title">Upcoming changes</string>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_title">Precipitation</string>
+    <string name="map_layer_precipitation">Precipitation</string>
+    <string name="map_layer_clouds_and_precipitation">Clouds &amp; rain</string>
+    <string name="map_layer_temperature">Temperature</string>
+    <string name="map_layer_wind">Wind</string>
+    <string name="map_layer_uv">UV index</string>
+    <string name="map_layer_wind_gust">Wind gusts</string>
+    <string name="map_layer_temp_change">24h temp change</string>
+    <string name="map_layer_precip_24h">24h precip</string>
+    <string name="map_layer_snow_24h">24h snow</string>
+    <string name="map_layer_snow_forecast">Snow forecast</string>
+    <string name="map_layer_road_weather">Road conditions</string>
+    <string name="map_missing">Location not found.</string>
+    <string name="map_radar_error">Couldn\'t load weather layer.</string>
+    <string name="map_play">Play map animation</string>
+    <string name="map_pause">Pause map animation</string>
+    <string name="map_legend_expand">Expand legend</string>
+    <string name="map_legend_collapse">Collapse legend</string>
+    <string name="map_timeline_description">Weather layer timeline</string>
+    <string name="map_attribution_description">Map data source and copyright</string>
+    <string name="map_zoom_in">Zoom in</string>
+    <string name="map_zoom_out">Zoom out</string>
+</resources>

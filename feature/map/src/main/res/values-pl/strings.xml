@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="map_title">Opady</string>
+    <string name="map_layer_precipitation">Opady</string>
+    <string name="map_layer_clouds_and_precipitation">Chmury i opady</string>
+    <string name="map_layer_temperature">Temperatura</string>
+    <string name="map_layer_wind">Wiatr</string>
+    <string name="map_layer_uv">Indeks UV</string>
+    <string name="map_layer_wind_gust">Porywy wiatru</string>
+    <string name="map_layer_temp_change">Zmiana temp. 24h</string>
+    <string name="map_layer_precip_24h">Opady 24h</string>
+    <string name="map_layer_snow_24h">Śnieg 24h</string>
+    <string name="map_layer_snow_forecast">Prognoza śniegu</string>
+    <string name="map_layer_road_weather">Warunki drogowe</string>
+    <string name="map_missing">Nie znaleziono tej lokalizacji.</string>
+    <string name="map_radar_error">Nie udało się pobrać warstwy pogodowej.</string>
+    <string name="map_play">Odtwórz animację mapy</string>
+    <string name="map_pause">Wstrzymaj animację mapy</string>
+    <string name="map_legend_expand">Rozwiń legendę</string>
+    <string name="map_legend_collapse">Zwiń legendę</string>
+    <string name="map_timeline_description">Oś czasu warstwy pogodowej</string>
+    <string name="map_attribution_description">Źródło danych mapy i prawa autorskie</string>
+    <string name="map_zoom_in">Przybliż mapę</string>
+    <string name="map_zoom_out">Oddal mapę</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Wygenerowane przez tools/graphics/gen_graphics.py — nie edytować ręcznie. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M13.85,27.6C9.97,27.6 6.76,24.59 6.52,20.72C6.27,16.85 9.07,13.45 12.91,12.96C13.6,8.49 17.21,5.04 21.7,4.56C26.2,4.07 30.45,6.67 32.08,10.89C34.39,10.55 36.73,11.2 38.55,12.66C40.36,14.12 41.49,16.28 41.65,18.6C41.82,20.93 41.01,23.22 39.42,24.93C37.83,26.63 35.61,27.6 33.27,27.6ZM13.85,27.6"
+        android:strokeColor="#1C1E44"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M25.5,29.5L18,39L22.5,39L20.5,45.5L28,35.5L23.5,35.5ZM25.5,29.5"
+        android:fillColor="#F9AB00" />
+    <path
+        android:pathData="M35,34.75C35.68,36.4 37.7,36.98 37.7,39.55C37.7,43.15 32.3,43.15 32.3,39.55C32.3,36.98 34.32,36.4 35,34.75ZM35,34.75"
+        android:fillColor="#0958C8" />
+</vector>

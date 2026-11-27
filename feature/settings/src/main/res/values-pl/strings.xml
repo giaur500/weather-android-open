@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Ustawienia</string>
+    <string name="settings_units">Jednostki</string>
+    <string name="settings_units_auto">Automatycznie</string>
+    <string name="settings_units_auto_hint">Według regionu ustawionego w urządzeniu</string>
+    <string name="settings_units_metric">Metryczne</string>
+    <string name="settings_units_metric_hint">°C, km/godz., mm, hPa, km</string>
+    <string name="settings_units_imperial">Imperialne</string>
+    <string name="settings_units_imperial_hint">°F, mph, cale, inHg, mile</string>
+    <string name="settings_backend">Źródło danych</string>
+    <string name="settings_backend_builtin">Wbudowane</string>
+    <string name="settings_backend_custom">Niestandardowe</string>
+    <string name="settings_backend_custom_empty">Brak dodanych źródeł niestandardowych.</string>
+    <string name="settings_backend_add_from_file">Dodaj źródło z pliku</string>
+    <string name="settings_backend_importing">Importowanie…</string>
+    <string name="settings_backend_version">v%1$s</string>
+    <string name="settings_backend_delete_cd">Usuń źródło %1$s</string>
+    <string name="settings_backend_status_configured">Skonfigurowano</string>
+    <string name="settings_backend_status_required_missing">Wymaga konfiguracji</string>
+    <string name="settings_backend_status_not_required">Nie wymaga konfiguracji</string>
+    <string name="settings_backend_configure">Konfiguruj</string>
+
+    <!-- Dialogi i komunikaty dla niestandardowych źródeł danych -->
+    <string name="settings_backend_overwrite_title">Nadpisać istniejącego dostawcę?</string>
+    <string name="settings_backend_overwrite_body">Dostawca „%1$s” w wersji v%2$s jest już zainstalowany. Nadpisanie zaktualizuje paczkę wtyczki i zachowa dotychczasową konfigurację.</string>
+    <string name="settings_backend_overwrite_confirm">Nadpisz</string>
+    <string name="settings_backend_switch_title">Przełączyć źródło danych?</string>
+    <string name="settings_backend_switch_body_added">Dodano źródło „%1$s” (v%2$s). Czy chcesz od razu na nie przełączyć?</string>
+    <string name="settings_backend_switch_body_updated">Zaktualizowano źródło „%1$s” (v%2$s) z zachowaniem konfiguracji. Czy chcesz na nie przełączyć?</string>
+    <string name="settings_backend_switch_confirm">Przełącz</string>
+    <string name="settings_backend_switch_later">Później</string>
+    <string name="settings_backend_delete_title">Usunąć źródło danych?</string>
+    <string name="settings_backend_delete_body">Źródło „%1$s” (v%2$s) oraz jego zapisana konfiguracja i pamięć podręczna zostaną trwale usunięte.</string>
+    <string name="settings_backend_delete_confirm">Usuń</string>
+    <string name="settings_backend_cancel">Anuluj</string>
+    <string name="settings_backend_cannot_delete_active">Dostawca „%1$s” jest obecnie w użyciu. Najpierw przełącz źródło danych na innego dostawcę.</string>
+    <string name="settings_backend_removed">Usunięto źródło „%1$s” (v%2$s).</string>
+    <string name="settings_backend_updated_active">Zaktualizowano źródło „%1$s” (v%2$s). Konfiguracja została zachowana.</string>
+    <string name="settings_backend_import_read_failed">Nie udało się odczytać wybranego pliku.</string>
+    <string name="settings_backend_import_err_unsupported">Ten wariant aplikacji nie obsługuje wtyczek niestandardowych.</string>
+    <string name="settings_backend_import_err_too_large">Plik wtyczki jest za duży (maksymalnie 2 MB).</string>
+    <string name="settings_backend_import_err_archive">Wybrany plik nie jest poprawną paczką wtyczki (.wplug / .zip).</string>
+    <string name="settings_backend_import_err_missing_manifest">W paczce brakuje pliku manifest.json.</string>
+    <string name="settings_backend_import_err_invalid_manifest">Plik manifest.json ma nieprawidłową zawartość.</string>
+    <string name="settings_backend_import_err_api_version">Ta wtyczka wymaga nieobsługiwanej wersji API wtyczek.</string>
+    <string name="settings_backend_import_err_missing_script">W paczce brakuje skryptu wejściowego wtyczki.</string>
+    <string name="settings_backend_import_err_script_load">Nie udało się uruchomić skryptu wtyczki.</string>
+    <string name="settings_backend_import_err_storage">Nie udało się zapisać paczki wtyczki w pamięci aplikacji.</string>
+
+    <string name="settings_theme">Motyw</string>
+    <string name="settings_theme_system">Zgodny z systemem</string>
+    <string name="settings_theme_system_hint">Jasny albo ciemny, jak w ustawieniach urządzenia</string>
+    <string name="settings_theme_light">Jasny</string>
+    <string name="settings_theme_light_hint">Szczegóły pogody nocą zostają ciemne, jak niebo</string>
+    <string name="settings_theme_dark">Ciemny</string>
+    <string name="settings_theme_dark_hint">Także szczegóły pogody w dzień</string>
+    <string name="settings_scale">Skalowanie interfejsu</string>
+    <string name="settings_scale_hint">Powiększa albo pomniejsza cały interfejs — jak rozmiar wyświetlania w ustawieniach Androida. Przy większej skali na ekranie mieści się mniej.</string>
+    <string name="settings_scale_value">%1$d%%</string>
+    <string name="settings_scale_reset" formatted="false">Przywróć 100%</string>
+
+    <!-- Ekran konfiguracji dostawcy -->
+    <string name="backend_config_title">Konfiguracja dostawcy</string>
+    <string name="backend_config_not_found">Ten dostawca danych nie jest dostępny.</string>
+    <string name="backend_config_save">Zapisz</string>
+    <string name="backend_config_reset">Przywróć domyślne</string>
+    <string name="backend_config_test">Sprawdź połączenie</string>
+    <string name="backend_config_testing">Sprawdzanie…</string>
+    <string name="backend_config_test_ok">Połączenie działa poprawnie.</string>
+    <string name="backend_config_show">Pokaż</string>
+    <string name="backend_config_hide">Ukryj</string>
+    <string name="backend_config_open_link">Otwórz</string>
+</resources>

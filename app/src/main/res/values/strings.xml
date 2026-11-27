@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather</string>
+    <!-- Przypięty skrót lokalizacji, którą usunięto z listy. -->
+    <string name="shortcut_location_removed">This place is no longer on your list</string>
+</resources>

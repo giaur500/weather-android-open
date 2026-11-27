@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sun_missing">Tej lokalizacji nie ma już na liście.</string>
+    <string name="sun_no_data">Brak danych o wschodzie i zachodzie słońca dla tego dnia.</string>
+    <string name="sun_about_dawn">chwila, w której niebo zaczyna jaśnieć przed wschodem słońca.</string>
+    <string name="sun_about_sunrise">chwila, w której słońce wyłania się zza horyzontu.</string>
+    <string name="sun_about_noon">chwila, w której słońce stoi najwyżej na niebie — w połowie drogi od wschodu do zachodu.</string>
+    <string name="sun_about_sunset">chwila, w której słońce chowa się za horyzontem.</string>
+    <string name="sun_about_dusk">chwila, w której po zachodzie słońca gaśnie resztka światła dziennego.</string>
+    <string name="sun_day_length">Długość dnia</string>
+    <string name="sun_night_length">Długość nocy</string>
+    <string name="sun_elevation_above">Słońce %1$s nad horyzontem</string>
+    <string name="sun_elevation_below">Słońce %1$s pod horyzontem</string>
+    <string name="sun_noon_elevation">Maksymalna wysokość w południe: %1$s</string>
+</resources>

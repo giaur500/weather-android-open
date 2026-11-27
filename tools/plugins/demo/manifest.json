@@ -1,0 +1,1419 @@
+{
+  "pluginApiVersion": 1,
+  "id": "demo",
+  "version": "1.0.0",
+  "displayName": "Demo (offline)",
+  "description": {
+    "default": "Offline showcase plugin serving rich synthetic weather data covering every GUI screen, tile, alert level, synoptic commentary, ground temperature, surface pressure, radar legend and settings field without network access.",
+    "translations": {
+      "pl": "Wtyczka demonstracyjna offline z pełnym zestawem fikcyjnych danych pogodowych: wszystkie ekrany i kafelki GUI, ostrzeżenia, komentarz synoptyka, temperatura gruntu, ciśnienie stacyjne, 11 warstw mapy z legendami oraz wszystkie typy pól konfiguracji."
+    }
+  },
+  "attribution": {
+    "displayName": "Demo (offline)",
+    "homepageUrl": "https://weather.example/"
+  },
+  "entry": "plugin.js",
+  "allowedHosts": [
+    "demo.invalid"
+  ],
+  "forecastUrlTemplate": "https://weather.example/forecast?lat={lat}&lon={lon}&lang={lang}",
+  "supportsConnectionTest": true,
+  "capabilities": {
+    "supportedHourlyRanges": [
+      "HOURS_6",
+      "HOURS_12",
+      "DAY_1",
+      "DAYS_2",
+      "DAYS_3",
+      "DAYS_7",
+      "DAYS_10",
+      "DAYS_15"
+    ],
+    "supportsCoordinatesForecast": true,
+    "supportsQuarters": true,
+    "supportsAirQuality": true,
+    "airQualityScale": "EAQI",
+    "supportsAlerts": true,
+    "supportsTwilight": true,
+    "supportsLocationSearch": true,
+    "supportsReverseGeocoding": true,
+    "mapLayers": [
+      "PRECIPITATION",
+      "CLOUDS_AND_PRECIPITATION",
+      "TEMPERATURE",
+      "WIND",
+      "UV",
+      "WIND_GUST",
+      "TEMP_CHANGE",
+      "PRECIP_24H",
+      "SNOW_24H",
+      "SNOW_FORECAST",
+      "ROAD_WEATHER"
+    ]
+  },
+  "configSchema": {
+    "allowUserEdit": true,
+    "fields": [
+      {
+        "type": "notice",
+        "key": "demo_info",
+        "label": {
+          "default": "Offline demonstration data",
+          "translations": {
+            "pl": "Fikcyjne dane demonstracyjne offline"
+          }
+        },
+        "description": {
+          "default": "This plugin works completely offline without network requests. All options below are optional and let you toggle individual UI features or simulate edge cases.",
+          "translations": {
+            "pl": "Wtyczka działa całkowicie offline bez żadnych połączeń sieciowych. Wszystkie opcje poniżej są opcjonalne i pozwalają przełączać poszczególne elementy interfejsu lub symulować przypadki brzegowe."
+          }
+        },
+        "linkUrl": "https://weather.example/",
+        "linkLabel": {
+          "default": "Sample external link",
+          "translations": {
+            "pl": "Przykładowy link zewnętrzny"
+          }
+        }
+      },
+      {
+        "type": "select",
+        "key": "scenario_preset",
+        "label": {
+          "default": "Weather scenario",
+          "translations": {
+            "pl": "Scenariusz pogody"
+          }
+        },
+        "description": {
+          "default": "Choose Auto to vary weather by location, or force one scenario across every location.",
+          "translations": {
+            "pl": "Tryb Auto dobiera pogodę do lokalizacji; pozostałe opcje wymuszają wybrany scenariusz dla każdego miejsca."
+          }
+        },
+        "options": [
+          {
+            "value": "auto",
+            "label": {
+              "default": "Auto (by location)",
+              "translations": {
+                "pl": "Auto (według lokalizacji)"
+              }
+            }
+          },
+          {
+            "value": "full_showcase",
+            "label": {
+              "default": "Full GUI showcase (all fields)",
+              "translations": {
+                "pl": "Pełny pokaz GUI (wszystkie pola)"
+              }
+            }
+          },
+          {
+            "value": "clear_day",
+            "label": {
+              "default": "Clear sunny day (high UV)",
+              "translations": {
+                "pl": "Bezchmurny dzień (wysokie UV)"
+              }
+            }
+          },
+          {
+            "value": "storm",
+            "label": {
+              "default": "Severe storm & wind gusts",
+              "translations": {
+                "pl": "Silna burza i porywy wiatru"
+              }
+            }
+          },
+          {
+            "value": "snow",
+            "label": {
+              "default": "Winter snowstorm",
+              "translations": {
+                "pl": "Śnieżyca i mróz"
+              }
+            }
+          },
+          {
+            "value": "fog",
+            "label": {
+              "default": "Dense fog (0.4 km visibility)",
+              "translations": {
+                "pl": "Gęsta mgła (widoczność 0,4 km)"
+              }
+            }
+          },
+          {
+            "value": "heatwave",
+            "label": {
+              "default": "Desert heat & poor air quality",
+              "translations": {
+                "pl": "Upał i zła jakość powietrza"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "select",
+        "key": "alert_mode",
+        "label": {
+          "default": "Weather alerts",
+          "translations": {
+            "pl": "Ostrzeżenia pogodowe"
+          }
+        },
+        "description": {
+          "default": "Control active alerts shown on location cards and the forecast screen.",
+          "translations": {
+            "pl": "Steruje aktywnymi ostrzeżeniami na liście lokalizacji i ekranie prognozy."
+          }
+        },
+        "options": [
+          {
+            "value": "by_location",
+            "label": {
+              "default": "By location profile",
+              "translations": {
+                "pl": "Według profilu lokalizacji"
+              }
+            }
+          },
+          {
+            "value": "all_levels",
+            "label": {
+              "default": "All levels (red, orange, yellow)",
+              "translations": {
+                "pl": "Wszystkie stopnie (czerwone, pomarańczowe, żółte)"
+              }
+            }
+          },
+          {
+            "value": "single_yellow",
+            "label": {
+              "default": "Single yellow alert",
+              "translations": {
+                "pl": "Pojedyncze żółte ostrzeżenie"
+              }
+            }
+          },
+          {
+            "value": "none",
+            "label": {
+              "default": "Disabled (no alerts)",
+              "translations": {
+                "pl": "Wyłączone (brak ostrzeżeń)"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "select",
+        "key": "aqi_scale",
+        "label": {
+          "default": "Air quality scale",
+          "translations": {
+            "pl": "Skala jakości powietrza"
+          }
+        },
+        "description": {
+          "default": "Switch between European EAQI (with scale guide) and US EPA.",
+          "translations": {
+            "pl": "Przełącza między skalą europejską EAQI (z opisem poziomów) a amerykańską US EPA."
+          }
+        },
+        "options": [
+          {
+            "value": "EAQI",
+            "label": {
+              "default": "EAQI (European, 1–6)",
+              "translations": {
+                "pl": "EAQI (europejska, 1–6)"
+              }
+            }
+          },
+          {
+            "value": "US_EPA",
+            "label": {
+              "default": "US EPA (0–500)",
+              "translations": {
+                "pl": "US EPA (0–500)"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "type": "toggle",
+        "key": "include_synoptic_commentary",
+        "label": {
+          "default": "Synoptic commentary",
+          "translations": {
+            "pl": "Komentarz synoptyka"
+          }
+        },
+        "description": {
+          "default": "Include a multi-paragraph synoptic commentary card on the forecast screen.",
+          "translations": {
+            "pl": "Dołączaj wieloakapitową kartę komentarza synoptyka na ekranie prognozy."
+          }
+        }
+      },
+      {
+        "type": "toggle",
+        "key": "include_ground_temperature",
+        "label": {
+          "default": "Ground temperatures (min / avg / max)",
+          "translations": {
+            "pl": "Temperatury gruntu (min / śr. / max)"
+          }
+        },
+        "description": {
+          "default": "Provide ground temperature series to show the 4-mode switcher in the hourly strip.",
+          "translations": {
+            "pl": "Udostępniaj serie temperatury gruntu, aby pokazać 4-trybowy przełącznik w prognozie godzinowej."
+          }
+        }
+      },
+      {
+        "type": "toggle",
+        "key": "include_surface_pressure",
+        "label": {
+          "default": "Station / surface pressure",
+          "translations": {
+            "pl": "Ciśnienie na poziomie gruntu"
+          }
+        },
+        "description": {
+          "default": "Show surface pressure alongside sea-level pressure on the pressure tile and chart.",
+          "translations": {
+            "pl": "Pokazuj ciśnienie stacyjne obok zredukowanego na kafelku i wykresie ciśnienia."
+          }
+        }
+      },
+      {
+        "type": "toggle",
+        "key": "include_quarters",
+        "label": {
+          "default": "15-minute resolution",
+          "translations": {
+            "pl": "Rozdzielczość 15-minutowa"
+          }
+        },
+        "description": {
+          "default": "Generate 28 quarter-hourly forecast entries for the next 7 hours.",
+          "translations": {
+            "pl": "Generuj 28 kwadransowych wpisów prognozy na najbliższe 7 godzin."
+          }
+        }
+      },
+      {
+        "type": "toggle",
+        "key": "reject_outside_poland",
+        "label": {
+          "default": "Reject locations outside Poland",
+          "translations": {
+            "pl": "Odrzucaj lokalizacje spoza Polski"
+          }
+        },
+        "description": {
+          "default": "Return LOCATION_NOT_SUPPORTED for coordinates outside Poland to test greyed-out cards on the locations list.",
+          "translations": {
+            "pl": "Zwracaj błąd LOCATION_NOT_SUPPORTED dla współrzędnych spoza Polski, aby przetestować wyszarzone karty na liście lokalizacji."
+          }
+        }
+      },
+      {
+        "type": "text",
+        "key": "commentary_tag",
+        "label": {
+          "default": "Commentary title prefix (optional)",
+          "translations": {
+            "pl": "Prefiks tytułu komentarza (opcjonalny)"
+          }
+        },
+        "description": {
+          "default": "Demonstrates text input with regex validation (1–24 letters, digits, spaces, . _ -).",
+          "translations": {
+            "pl": "Demonstruje pole tekstowe z walidacją regex (1–24 litery, cyfry, spacje, . _ -)."
+          }
+        },
+        "placeholder": {
+          "default": "e.g. Demo #1",
+          "translations": {
+            "pl": "np. Test 1"
+          }
+        },
+        "required": false,
+        "pattern": "^[A-Za-z0-9 ._ąćęłńóśźżĄĆĘŁŃÓŚŹŻ-]{1,24}$",
+        "patternError": {
+          "default": "Use 1–24 letters, digits, spaces or . _ -",
+          "translations": {
+            "pl": "Użyj 1–24 liter, cyfr, spacji lub znaków . _ -"
+          }
+        }
+      },
+      {
+        "type": "text",
+        "key": "test_token",
+        "label": {
+          "default": "Demo secret token (optional)",
+          "translations": {
+            "pl": "Przykładowy token sekretu (opcjonalny)"
+          }
+        },
+        "description": {
+          "default": "Leave empty for success. Enter 'invalid', 'offline' or 'server' to test connection error handling.",
+          "translations": {
+            "pl": "Pozostaw puste dla sukcesu. Wpisz 'invalid', 'offline' albo 'server', aby przetestować obsługę błędów testu połączenia."
+          }
+        },
+        "placeholder": {
+          "default": "empty = OK, invalid / offline / server",
+          "translations": {
+            "pl": "puste = OK, invalid / offline / server"
+          }
+        },
+        "required": false,
+        "secret": true,
+        "helpUrl": "https://weather.example/demo-plugin",
+        "helpLinkLabel": {
+          "default": "How test tokens work",
+          "translations": {
+            "pl": "Jak działają tokeny testowe"
+          }
+        }
+      }
+    ]
+  },
+  "radar": {
+    "tileHttpRule": {
+      "hostSuffixes": [
+        "demo.invalid"
+      ],
+      "shortCircuitNoContent": true
+    },
+    "legends": {
+      "PRECIPITATION": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Lekkie"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Heavy",
+          "translations": {
+            "pl": "Obfite"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#6AD44E",
+              "#528C51",
+              "#F6E05E",
+              "#E89238"
+            ],
+            "segmentWidthDp": 16
+          },
+          {
+            "colorsArgb": [
+              "#9AD8FA",
+              "#6AA5F8",
+              "#4A7CEB"
+            ],
+            "segmentWidthDp": 12
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Rain (mm/hr)",
+              "translations": {
+                "pl": "Deszcz (mm/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Rain (in/hr)",
+              "translations": {
+                "pl": "Deszcz (cal/godz.)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#E89238",
+                "metricLabel": {
+                  "default": "Heavy (>15)",
+                  "translations": {
+                    "pl": "Obfite (>15)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>0.6)",
+                  "translations": {
+                    "pl": "Obfite (>0.6)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#F6E05E",
+                "metricLabel": "(4–15)",
+                "imperialLabel": "(0.16–0.6)"
+              },
+              {
+                "colorArgb": "#528C51",
+                "metricLabel": "(1–4)",
+                "imperialLabel": "(0.04–0.16)"
+              },
+              {
+                "colorArgb": "#6AD44E",
+                "metricLabel": {
+                  "default": "Light (0.2–1)",
+                  "translations": {
+                    "pl": "Lekkie (0,2–1)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0.01–0.04)",
+                  "translations": {
+                    "pl": "Lekkie (0.01–0.04)"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "metricTitle": {
+              "default": "Snow (cm/hr)",
+              "translations": {
+                "pl": "Śnieg (cm/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Snow (in/hr)",
+              "translations": {
+                "pl": "Śnieg (cal/godz.)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#4A7CEB",
+                "metricLabel": {
+                  "default": "Heavy (>0.4)",
+                  "translations": {
+                    "pl": "Obfite (>0,4)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>0.16)",
+                  "translations": {
+                    "pl": "Obfite (>0.16)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#6AA5F8",
+                "metricLabel": "(0,2–0,4)",
+                "imperialLabel": "(0.08–0.16)"
+              },
+              {
+                "colorArgb": "#9AD8FA",
+                "metricLabel": {
+                  "default": "Light (0–0.2)",
+                  "translations": {
+                    "pl": "Lekkie (0–0,2)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0–0.08)",
+                  "translations": {
+                    "pl": "Lekkie (0–0.08)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "CLOUDS_AND_PRECIPITATION": {
+        "collapsedLeftMetric": {
+          "default": "Clouds",
+          "translations": {
+            "pl": "Chmury"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Heavy",
+          "translations": {
+            "pl": "Obfite"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#8A929D",
+              "#B8C0C9",
+              "#EAECEF"
+            ],
+            "segmentWidthDp": 12
+          },
+          {
+            "colorsArgb": [
+              "#6AD44E",
+              "#F6E05E",
+              "#E89238"
+            ],
+            "segmentWidthDp": 14
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Cloud cover",
+              "translations": {
+                "pl": "Zachmurzenie"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#EAECEF",
+                "metricLabel": {
+                  "default": "Dense",
+                  "translations": {
+                    "pl": "Gęste"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#B8C0C9",
+                "metricLabel": {
+                  "default": "Moderate",
+                  "translations": {
+                    "pl": "Umiarkowane"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#8A929D",
+                "metricLabel": {
+                  "default": "Light",
+                  "translations": {
+                    "pl": "Lekkie"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "metricTitle": {
+              "default": "Rain (mm/hr)",
+              "translations": {
+                "pl": "Deszcz (mm/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Rain (in/hr)",
+              "translations": {
+                "pl": "Deszcz (cal/godz.)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#E89238",
+                "metricLabel": {
+                  "default": "Heavy (>15)",
+                  "translations": {
+                    "pl": "Obfite (>15)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>0.6)",
+                  "translations": {
+                    "pl": "Obfite (>0.6)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#F6E05E",
+                "metricLabel": "(4–15)",
+                "imperialLabel": "(0.16–0.6)"
+              },
+              {
+                "colorArgb": "#528C51",
+                "metricLabel": "(1–4)",
+                "imperialLabel": "(0.04–0.16)"
+              },
+              {
+                "colorArgb": "#6AD44E",
+                "metricLabel": {
+                  "default": "Light (0.2–1)",
+                  "translations": {
+                    "pl": "Lekkie (0,2–1)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0.01–0.04)",
+                  "translations": {
+                    "pl": "Lekkie (0.01–0.04)"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "metricTitle": {
+              "default": "Snow (cm/hr)",
+              "translations": {
+                "pl": "Śnieg (cm/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Snow (in/hr)",
+              "translations": {
+                "pl": "Śnieg (cal/godz.)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#4A7CEB",
+                "metricLabel": {
+                  "default": "Heavy (>0.4)",
+                  "translations": {
+                    "pl": "Obfite (>0,4)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>0.16)",
+                  "translations": {
+                    "pl": "Obfite (>0.16)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#6AA5F8",
+                "metricLabel": "(0,2–0,4)",
+                "imperialLabel": "(0.08–0.16)"
+              },
+              {
+                "colorArgb": "#9AD8FA",
+                "metricLabel": {
+                  "default": "Light (0–0.2)",
+                  "translations": {
+                    "pl": "Lekkie (0–0,2)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0–0.08)",
+                  "translations": {
+                    "pl": "Lekkie (0–0.08)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "TEMPERATURE": {
+        "collapsedLeftMetric": "−25°",
+        "collapsedLeftImperial": "−13°",
+        "collapsedRightMetric": "+30°",
+        "collapsedRightImperial": "+86°",
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#7E1968",
+              "#799BD0",
+              "#24299E",
+              "#E9DB4D",
+              "#DC7500",
+              "#B3263C"
+            ],
+            "segmentWidthDp": 16
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Temperature (°C)",
+              "translations": {
+                "pl": "Temperatura (°C)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Temperature (°F)",
+              "translations": {
+                "pl": "Temperatura (°F)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#B3263C",
+                "metricLabel": ">30°",
+                "imperialLabel": ">86°"
+              },
+              {
+                "colorArgb": "#DC7500",
+                "metricLabel": "20–30°",
+                "imperialLabel": "68–86°"
+              },
+              {
+                "colorArgb": "#E9DB4D",
+                "metricLabel": "10–20°",
+                "imperialLabel": "50–68°"
+              },
+              {
+                "colorArgb": "#24299E",
+                "metricLabel": "0–10°",
+                "imperialLabel": "32–50°"
+              },
+              {
+                "colorArgb": "#799BD0",
+                "metricLabel": "−15–0°",
+                "imperialLabel": "5–32°"
+              },
+              {
+                "colorArgb": "#7E1968",
+                "metricLabel": "<−15°",
+                "imperialLabel": "<5°"
+              }
+            ]
+          }
+        ]
+      },
+      "WIND": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Słaby"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Strong",
+          "translations": {
+            "pl": "Silny"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#45CEFF",
+              "#1C7AF0",
+              "#0D4ED0",
+              "#082A94"
+            ],
+            "segmentWidthDp": 22
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Wind speed (km/h)",
+              "translations": {
+                "pl": "Prędkość wiatru (km/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Wind speed (mph)",
+              "translations": {
+                "pl": "Prędkość wiatru (mph)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#082A94",
+                "metricLabel": {
+                  "default": "Strong (>75)",
+                  "translations": {
+                    "pl": "Silny (>75)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Strong (>45)",
+                  "translations": {
+                    "pl": "Silny (>45)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#0D4ED0",
+                "metricLabel": "(45–75)",
+                "imperialLabel": "(28–45)"
+              },
+              {
+                "colorArgb": "#1C7AF0",
+                "metricLabel": "(25–45)",
+                "imperialLabel": "(15–28)"
+              },
+              {
+                "colorArgb": "#45CEFF",
+                "metricLabel": {
+                  "default": "Moderate (15–25)",
+                  "translations": {
+                    "pl": "Umiarkowany (15–25)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Moderate (10–15)",
+                  "translations": {
+                    "pl": "Umiarkowany (10–15)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "UV": {
+        "collapsedLeftMetric": {
+          "default": "Low",
+          "translations": {
+            "pl": "Niski"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Extr.",
+          "translations": {
+            "pl": "Ekstr."
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#6E6E6E",
+              "#E6D933",
+              "#E07814",
+              "#DC0F0F",
+              "#D7418C"
+            ],
+            "segmentWidthDp": 18
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "UV index",
+              "translations": {
+                "pl": "Indeks UV"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#D7418C",
+                "metricLabel": {
+                  "default": "Extreme (11+)",
+                  "translations": {
+                    "pl": "Ekstremalny (11+)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#DC0F0F",
+                "metricLabel": {
+                  "default": "Very high (8–10)",
+                  "translations": {
+                    "pl": "Bardzo wysoki (8–10)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#E07814",
+                "metricLabel": {
+                  "default": "High (6–7)",
+                  "translations": {
+                    "pl": "Wysoki (6–7)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#E6D933",
+                "metricLabel": {
+                  "default": "Moderate (3–5)",
+                  "translations": {
+                    "pl": "Umiarkowany (3–5)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#6E6E6E",
+                "metricLabel": {
+                  "default": "Low (1–2)",
+                  "translations": {
+                    "pl": "Niski (1–2)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "WIND_GUST": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Słabe"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Strong",
+          "translations": {
+            "pl": "Silne"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#31A2FF",
+              "#0550CB",
+              "#002392",
+              "#5A0D90"
+            ],
+            "segmentWidthDp": 22
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Wind gusts (km/h)",
+              "translations": {
+                "pl": "Porywy wiatru (km/godz.)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Wind gusts (mph)",
+              "translations": {
+                "pl": "Porywy wiatru (mph)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#5A0D90",
+                "metricLabel": {
+                  "default": "Strong (>75)",
+                  "translations": {
+                    "pl": "Silne (>75)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Strong (>45)",
+                  "translations": {
+                    "pl": "Silne (>45)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#002392",
+                "metricLabel": "(50–75)",
+                "imperialLabel": "(30–45)"
+              },
+              {
+                "colorArgb": "#0550CB",
+                "metricLabel": "(35–50)",
+                "imperialLabel": "(22–30)"
+              },
+              {
+                "colorArgb": "#31A2FF",
+                "metricLabel": {
+                  "default": "Moderate (25–35)",
+                  "translations": {
+                    "pl": "Umiarkowane (25–35)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Moderate (15–22)",
+                  "translations": {
+                    "pl": "Umiarkowane (15–22)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "TEMP_CHANGE": {
+        "collapsedLeftMetric": "−10°",
+        "collapsedLeftImperial": "−18°",
+        "collapsedRightMetric": "+10°",
+        "collapsedRightImperial": "+18°",
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#2428E4",
+              "#758AF1",
+              "#88867B",
+              "#D7D230",
+              "#D77F11"
+            ],
+            "segmentWidthDp": 18
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "24h temp change (°C)",
+              "translations": {
+                "pl": "Zmiana temp. 24h (°C)"
+              }
+            },
+            "imperialTitle": {
+              "default": "24h temp change (°F)",
+              "translations": {
+                "pl": "Zmiana temp. 24h (°F)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#D77F11",
+                "metricLabel": ">+10°",
+                "imperialLabel": ">+18°"
+              },
+              {
+                "colorArgb": "#D7D230",
+                "metricLabel": "+2..+10°",
+                "imperialLabel": "+4..+18°"
+              },
+              {
+                "colorArgb": "#88867B",
+                "metricLabel": "−2..+2°",
+                "imperialLabel": "−4..+4°"
+              },
+              {
+                "colorArgb": "#758AF1",
+                "metricLabel": "−10..−2°",
+                "imperialLabel": "−18..−4°"
+              },
+              {
+                "colorArgb": "#2428E4",
+                "metricLabel": "<−10°",
+                "imperialLabel": "<−18°"
+              }
+            ]
+          }
+        ]
+      },
+      "PRECIP_24H": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Lekkie"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Heavy",
+          "translations": {
+            "pl": "Obfite"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#00DF7E",
+              "#007B33",
+              "#CACF09",
+              "#DB0000",
+              "#A700C7"
+            ],
+            "segmentWidthDp": 18
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "24h precipitation (mm)",
+              "translations": {
+                "pl": "Opady 24h (mm)"
+              }
+            },
+            "imperialTitle": {
+              "default": "24h precipitation (in)",
+              "translations": {
+                "pl": "Opady 24h (cal)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#A700C7",
+                "metricLabel": {
+                  "default": "Heavy (>100)",
+                  "translations": {
+                    "pl": "Obfite (>100)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>4)",
+                  "translations": {
+                    "pl": "Obfite (>4)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#DB0000",
+                "metricLabel": "(50–100)",
+                "imperialLabel": "(2–4)"
+              },
+              {
+                "colorArgb": "#CACF09",
+                "metricLabel": "(10–50)",
+                "imperialLabel": "(0.4–2)"
+              },
+              {
+                "colorArgb": "#00DF7E",
+                "metricLabel": {
+                  "default": "Light (0.2–10)",
+                  "translations": {
+                    "pl": "Lekkie (0,2–10)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0.01–0.4)",
+                  "translations": {
+                    "pl": "Lekkie (0.01–0.4)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "SNOW_24H": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Lekkie"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Heavy",
+          "translations": {
+            "pl": "Obfite"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#08BFE3",
+              "#0891B0",
+              "#8F8EF3",
+              "#EBA5E2"
+            ],
+            "segmentWidthDp": 22
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "24h snowfall (cm)",
+              "translations": {
+                "pl": "Opady śniegu 24h (cm)"
+              }
+            },
+            "imperialTitle": {
+              "default": "24h snowfall (in)",
+              "translations": {
+                "pl": "Opady śniegu 24h (cal)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#EBA5E2",
+                "metricLabel": {
+                  "default": "Heavy (>40)",
+                  "translations": {
+                    "pl": "Obfite (>40)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>16)",
+                  "translations": {
+                    "pl": "Obfite (>16)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#8F8EF3",
+                "metricLabel": "(10–40)",
+                "imperialLabel": "(4–16)"
+              },
+              {
+                "colorArgb": "#0891B0",
+                "metricLabel": "(2–10)",
+                "imperialLabel": "(1–4)"
+              },
+              {
+                "colorArgb": "#08BFE3",
+                "metricLabel": {
+                  "default": "Light (0.2–2)",
+                  "translations": {
+                    "pl": "Lekkie (0,2–2)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0.1–1)",
+                  "translations": {
+                    "pl": "Lekkie (0.1–1)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "SNOW_FORECAST": {
+        "collapsedLeftMetric": {
+          "default": "Light",
+          "translations": {
+            "pl": "Lekkie"
+          }
+        },
+        "collapsedRightMetric": {
+          "default": "Heavy",
+          "translations": {
+            "pl": "Obfite"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#08BFE3",
+              "#0891B0",
+              "#8F8EF3",
+              "#EBA5E2"
+            ],
+            "segmentWidthDp": 22
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Snow forecast (cm)",
+              "translations": {
+                "pl": "Prognoza śniegu (cm)"
+              }
+            },
+            "imperialTitle": {
+              "default": "Snow forecast (in)",
+              "translations": {
+                "pl": "Prognoza śniegu (cal)"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#EBA5E2",
+                "metricLabel": {
+                  "default": "Heavy (>40)",
+                  "translations": {
+                    "pl": "Obfite (>40)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Heavy (>16)",
+                  "translations": {
+                    "pl": "Obfite (>16)"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#8F8EF3",
+                "metricLabel": "(10–40)",
+                "imperialLabel": "(4–16)"
+              },
+              {
+                "colorArgb": "#0891B0",
+                "metricLabel": "(2–10)",
+                "imperialLabel": "(1–4)"
+              },
+              {
+                "colorArgb": "#08BFE3",
+                "metricLabel": {
+                  "default": "Light (0.2–2)",
+                  "translations": {
+                    "pl": "Lekkie (0,2–2)"
+                  }
+                },
+                "imperialLabel": {
+                  "default": "Light (0.1–1)",
+                  "translations": {
+                    "pl": "Lekkie (0.1–1)"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      },
+      "ROAD_WEATHER": {
+        "collapsedLeftMetric": {
+          "default": "Roads",
+          "translations": {
+            "pl": "Drogi"
+          }
+        },
+        "miniStrips": [
+          {
+            "colorsArgb": [
+              "#34C045",
+              "#1E6BF8",
+              "#9B9B9B",
+              "#FA5284"
+            ],
+            "segmentWidthDp": 22
+          }
+        ],
+        "sections": [
+          {
+            "metricTitle": {
+              "default": "Road conditions",
+              "translations": {
+                "pl": "Warunki drogowe"
+              }
+            },
+            "rows": [
+              {
+                "colorArgb": "#FA5284",
+                "metricLabel": {
+                  "default": "Ice",
+                  "translations": {
+                    "pl": "Lód / gołoledź"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#9B9B9B",
+                "metricLabel": {
+                  "default": "Snow",
+                  "translations": {
+                    "pl": "Śnieg na drodze"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#1E6BF8",
+                "metricLabel": {
+                  "default": "Ponding",
+                  "translations": {
+                    "pl": "Kałuże / ulewa"
+                  }
+                }
+              },
+              {
+                "colorArgb": "#34C045",
+                "metricLabel": {
+                  "default": "Wet road",
+                  "translations": {
+                    "pl": "Mokra nawierzchnia"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

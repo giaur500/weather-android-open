@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Słońce za chmurą; rysunek mieści się w bezpiecznej strefie ikony adaptacyjnej (66 z 108 dp). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFC83D"
+        android:pathData="M62,44m-14,0a14,14 0,1 1,28 0a14,14 0,1 1,-28 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,72a11,11 0,0 1,0 -22a15,15 0,0 1,28.5 3.5a9.5,9.5 0,0 1,0.5 18.5z" />
+</vector>

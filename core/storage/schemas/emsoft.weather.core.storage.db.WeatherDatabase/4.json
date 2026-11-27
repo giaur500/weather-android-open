@@ -1,0 +1,102 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 4,
+    "identityHash": "074df7daf71db9abbbcab92f329bd779",
+    "entities": [
+      {
+        "tableName": "endpoint_cache",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`backend_id` TEXT NOT NULL, `location_key` TEXT NOT NULL, `language` TEXT NOT NULL, `units` TEXT NOT NULL, `endpoint` TEXT NOT NULL, `payload` TEXT, `expires_at` INTEGER NOT NULL, `valid_time_utc` INTEGER, `first_valid_time_utc` INTEGER, `observation_valid_time_utc` INTEGER, `fetched_at` INTEGER NOT NULL, PRIMARY KEY(`backend_id`, `location_key`, `language`, `units`, `endpoint`))",
+        "fields": [
+          {
+            "fieldPath": "backendId",
+            "columnName": "backend_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "locationKey",
+            "columnName": "location_key",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "language",
+            "columnName": "language",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "units",
+            "columnName": "units",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "endpoint",
+            "columnName": "endpoint",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "payload",
+            "columnName": "payload",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "expiresAtEpochMilli",
+            "columnName": "expires_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "validTimeUtc",
+            "columnName": "valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "firstValidTimeUtc",
+            "columnName": "first_valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "observationValidTimeUtc",
+            "columnName": "observation_valid_time_utc",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fetchedAtEpochMilli",
+            "columnName": "fetched_at",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "backend_id",
+            "location_key",
+            "language",
+            "units",
+            "endpoint"
+          ]
+        },
+        "indices": [
+          {
+            "name": "index_endpoint_cache_fetched_at",
+            "unique": false,
+            "columnNames": [
+              "fetched_at"
+            ],
+            "orders": [],
+            "createSql": "CREATE INDEX IF NOT EXISTS `index_endpoint_cache_fetched_at` ON `${TABLE_NAME}` (`fetched_at`)"
+          }
+        ]
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '074df7daf71db9abbbcab92f329bd779')"
+    ]
+  }
+}
